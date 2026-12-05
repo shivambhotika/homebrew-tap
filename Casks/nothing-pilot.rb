@@ -1,6 +1,6 @@
 cask "nothing-pilot" do
-  version "0.2.2"
-  sha256 "e6fe4d6cbca5dbafb56516a1240cc8ae4980bb23b303a8af9b61241ca82da5c5"
+  version "0.2.3"
+  sha256 "348dfd40cdc4c49842472f528fd20797001f87a313c3f4d2dd10570dfeec2d3e"
 
   url "https://github.com/shivambhotika/nothing-pilot/releases/download/v#{version}/NothingPilot-#{version}-macos.zip"
   name "Nothing Pilot"
